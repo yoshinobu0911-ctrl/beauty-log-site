@@ -1,0 +1,124 @@
+@charset "UTF-8";
+/*
+ * Static reproduction helpers for assets not present in Google Drive
+ * (img/common/* and img/4248esella/*). Keep style4207.css untouched.
+ */
+
+.site-header .logo span,
+.site-header .logo a {
+  width: auto !important;
+  height: auto !important;
+  padding-top: 0 !important;
+  background: none !important;
+  color: #e50055 !important;
+  font-size: 2rem;
+  letter-spacing: 0.04em;
+}
+
+.review li .icon {
+  background: #fb7698 !important;
+  border-radius: 50%;
+  width: 56px;
+  height: 56px;
+  padding-top: 9px;
+  box-sizing: border-box;
+  box-shadow: 0 2px 6px rgba(229, 0, 85, 0.25);
+}
+
+.review li .icon .number {
+  margin-top: 0 !important;
+  font-size: 2.4rem !important;
+}
+
+.heart-text:before {
+  content: "♥" !important;
+  background: none !important;
+  color: #fb7698;
+  width: auto !important;
+  height: auto !important;
+  margin-right: 6px !important;
+}
+
+.button.button-style01 {
+  padding-left: 38px;
+}
+
+.button.button-style01:before {
+  content: "▶" !important;
+  background: none !important;
+  color: #fff;
+  font-size: 1.8rem;
+  width: auto !important;
+  height: auto !important;
+  margin-top: -13px !important;
+  left: 12px !important;
+}
+
+.repro-banner {
+  margin-bottom: 1.6rem;
+  padding: 10px 14px;
+  border: 1px solid #f3b5c7;
+  border-radius: 6px;
+  background: #fff4f8;
+  color: #7c3850;
+  font-size: 1.25rem;
+  line-height: 1.5;
+}
+
+.repro-banner strong {
+  color: #e50055;
+}
+
+.repro-banner a {
+  color: #0088ff !important;
+  text-decoration: underline !important;
+  font-weight: bold;
+}
+
+.repro-media {
+  box-sizing: border-box;
+  width: 100%;
+  min-height: 190px;
+  margin-bottom: 1.2rem;
+  padding: 20px 16px;
+  border: 2px dashed #f3a6bc;
+  border-radius: 8px;
+  background: linear-gradient(135deg, #fff7fa 0%, #fff 100%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  gap: 6px;
+  color: #845c6b;
+}
+
+.repro-media--circle {
+  min-height: 0;
+  aspect-ratio: 1 / 1;
+  border-radius: 50%;
+  padding: 8px;
+}
+
+.repro-media__badge {
+  display: inline-block;
+  padding: 2px 9px;
+  border-radius: 999px;
+  background: #fb7698;
+  color: #fff;
+  font-size: 1.1rem;
+  font-weight: bold;
+  letter-spacing: 0.06em;
+}
+
+.repro-media__file {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 1.2rem;
+  color: #555;
+}
+
+.repro-media__desc {
+  font-size: 1.3rem;
+  line-height: 1.45;
+  color: #6b4c57;
+}

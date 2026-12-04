@@ -77,6 +77,19 @@
  * ==================================================== */
 __webpack_require__(3);
 
+// 画像のランダム表示
+$(function () {
+  var sorce = [
+  '<img src="https://placehold.jp/000dff/ffffff/150x150.png">',
+  '<img src="https://placehold.jp/ff0000/ffffff/150x150.png">',
+  '<img src="https://placehold.jp/09ff00/ffffff/150x150.png">'
+  ];
+  var randomList = Math.floor(Math.random() * sorce.length);
+  console.log( randomList );
+  $('.js-random').append(sorce[randomList]);
+});
+// 画像のランダム表示はここまで
+
 var setToday = function setToday() {
     var displays = $(".today"),
         date_obj = new Date(),
